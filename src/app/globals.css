@@ -4,11 +4,19 @@
   --font-sans: var(--font-sarabun), "TH Sarabun New", sans-serif;
 }
 
+html {
+  scrollbar-gutter: stable;
+}
+
 body {
   font-family: var(--font-sarabun), "TH Sarabun New", sans-serif;
 }
 
 @media print {
+  html {
+    scrollbar-gutter: auto !important;
+  }
+
   body,
   #pos-receipt-print,
   #pos-receipt-print *,

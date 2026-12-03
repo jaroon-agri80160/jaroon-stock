@@ -224,7 +224,7 @@ export default function CartPage() {
   }
 
   return (
-    <div className="max-w-3xl mx-auto space-y-5">
+    <div className="w-full space-y-5">
       <div className="flex items-center justify-between">
         <div className="flex items-center space-x-2.5">
           <div className="p-2 bg-emerald-600 text-white rounded-xl">
