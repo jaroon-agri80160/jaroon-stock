@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-sarabun), "TH Sarabun New", sans-serif;
+}
+
+body {
+  font-family: var(--font-sarabun), "TH Sarabun New", sans-serif;
+}
+
+@media print {
+  body,
+  #pos-receipt-print,
+  #pos-receipt-print *,
+  #qr-sticker-print-area,
+  #qr-sticker-print-area * {
+    font-family: var(--font-sarabun), "TH Sarabun New", sans-serif !important;
+  }
+
+  body * {
+    visibility: hidden !important;
+  }
+
+  /* โหมดพิมพ์ใบเสร็จ 80x185mm (ค่าเริ่มต้น) */
+  body:not([data-print-mode="sticker"]) #pos-receipt-print,
+  body:not([data-print-mode="sticker"]) #pos-receipt-print * {
+    visibility: visible !important;
+  }
+
+  body:not([data-print-mode="sticker"]) #pos-receipt-print {
+    position: absolute !important;
+    left: 0 !important;
+    top: 0 !important;
+    width: 80mm !important;
+    max-width: 80mm !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 4mm 4mm !important;
+    border: none !important;
+    box-shadow: none !important;
+    background: #ffffff !important;
+    color: #000000 !important;
+    box-sizing: border-box !important;
+  }
+
+  /* โหมดพิมพ์สติกเกอร์ QR Code (ขนาดกระดาษกำหนดจาก QrStickerModal) */
+  body[data-print-mode="sticker"] #qr-sticker-print-area,
+  body[data-print-mode="sticker"] #qr-sticker-print-area * {
+    visibility: visible !important;
+  }
+
+  body[data-print-mode="sticker"] #qr-sticker-print-area {
+    position: absolute !important;
+    left: 0 !important;
+    top: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+
+  body[data-print-mode="sticker"] .sticker-sheet-page {
+    box-shadow: none !important;
+    border: none !important;
+    margin: 0 !important;
+    page-break-after: always;
+    break-after: page;
+  }
+
+  body[data-print-mode="sticker"] .sticker-sheet-page:last-child {
+    page-break-after: auto;
+    break-after: auto;
+  }
+}
+
+@media print {
+  @page {
+    size: 80mm 185mm;
+    margin: 0;
+  }
+
+  html,
+  body {
+    height: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #ffffff !important;
+    overflow: visible !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}
