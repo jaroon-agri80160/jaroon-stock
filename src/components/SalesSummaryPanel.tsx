@@ -440,14 +440,14 @@ export default function SalesSummaryPanel() {
           </div>
           <div className="space-y-1 mt-1.5 text-xs">
             <div className="flex justify-between">
-              <span className="text-slate-500">เงินสด:</span>
+              <span className="text-slate-500">เงินสด</span>
               <span className="font-bold text-slate-800">
                 ฿{analytics.cashTotal.toLocaleString()}
               </span>
             </div>
             <div className="flex justify-between">
               <span className="text-slate-500 inline-flex items-center gap-1">
-                <QrCode className="h-3 w-3 text-sky-600" /> โอน / QR:
+                <QrCode className="h-3 w-3 text-sky-600" /> โอน / QR
               </span>
               <span className="font-bold text-sky-700">
                 ฿{analytics.transferTotal.toLocaleString()}
@@ -455,7 +455,7 @@ export default function SalesSummaryPanel() {
             </div>
             {analytics.creditTotal > 0 && (
               <div className="flex justify-between">
-                <span className="text-slate-500">ขายเชื่อ / อื่นๆ:</span>
+                <span className="text-slate-500">ขายเชื่อ / อื่นๆ</span>
                 <span className="font-bold text-amber-700">
                   ฿{analytics.creditTotal.toLocaleString()}
                 </span>
@@ -473,7 +473,7 @@ export default function SalesSummaryPanel() {
             {analytics.voidedCount} <span className="text-sm font-medium">ใบ</span>
           </p>
           <p className="text-[11px] text-rose-600 mt-1">
-            มูลค่าที่ยกเลิก: ฿{analytics.voidedAmount.toLocaleString()}
+            มูลค่าที่ยกเลิก ฿{analytics.voidedAmount.toLocaleString()}
           </p>
         </div>
       </div>

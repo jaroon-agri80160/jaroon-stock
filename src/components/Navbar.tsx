@@ -23,41 +23,48 @@ import AuthModal from "@/components/AuthModal";
 const DESKTOP_LINK_THEMES: Record<string, { active: string; inactive: string }> =
   {
     "/": {
-      active: "bg-emerald-600 text-white border-emerald-500 font-semibold shadow-xs",
+      active:
+        "bg-emerald-600/25 text-emerald-300 border-emerald-500/50 font-semibold shadow-xs",
       inactive:
-        "bg-emerald-50 text-emerald-700 border-emerald-200/80 hover:bg-emerald-100 hover:text-emerald-800 font-medium",
+        "bg-emerald-500/10 text-emerald-200 border-emerald-500/20 hover:bg-emerald-500/20 hover:text-white font-semibold",
     },
     "/pos": {
-      active: "bg-blue-600 text-white border-blue-500 font-semibold shadow-xs",
+      active:
+        "bg-blue-600/25 text-blue-300 border-blue-500/50 font-semibold shadow-xs",
       inactive:
-        "bg-blue-50 text-blue-700 border-blue-200/80 hover:bg-blue-100 hover:text-blue-800 font-medium",
+        "bg-blue-500/10 text-blue-200 border-blue-500/20 hover:bg-blue-500/20 hover:text-white font-semibold",
     },
     "/stock": {
-      active: "bg-amber-600 text-white border-amber-500 font-semibold shadow-xs",
+      active:
+        "bg-amber-600/25 text-amber-300 border-amber-500/50 font-semibold shadow-xs",
       inactive:
-        "bg-amber-50 text-amber-800 border-amber-200/80 hover:bg-amber-100 hover:text-amber-900 font-medium",
+        "bg-amber-500/10 text-amber-200 border-amber-500/20 hover:bg-amber-500/20 hover:text-white font-semibold",
     },
     "/history": {
-      active: "bg-purple-600 text-white border-purple-500 font-semibold shadow-xs",
+      active:
+        "bg-purple-600/25 text-purple-300 border-purple-500/50 font-semibold shadow-xs",
       inactive:
-        "bg-purple-50 text-purple-700 border-purple-200/80 hover:bg-purple-100 hover:text-purple-800 font-medium",
+        "bg-purple-500/10 text-purple-200 border-purple-500/20 hover:bg-purple-500/20 hover:text-white font-semibold",
     },
     "/system": {
-      active: "bg-indigo-600 text-white border-indigo-500 font-semibold shadow-xs",
+      active:
+        "bg-indigo-600/25 text-indigo-300 border-indigo-500/50 font-semibold shadow-xs",
       inactive:
-        "bg-indigo-50 text-indigo-700 border-indigo-200/80 hover:bg-indigo-100 hover:text-indigo-800 font-medium",
+        "bg-indigo-500/10 text-indigo-200 border-indigo-500/20 hover:bg-indigo-500/20 hover:text-white font-semibold",
     },
   };
 
 const DRAWER_LINK_THEMES: Record<string, { active: string; inactive: string }> =
   {
     "/": {
-      active: "bg-emerald-600/25 text-emerald-300 border-emerald-500/50 font-semibold",
+      active:
+        "bg-emerald-600/25 text-emerald-300 border-emerald-500/50 font-semibold",
       inactive:
         "bg-emerald-500/10 text-emerald-200 border-emerald-500/20 hover:bg-emerald-500/20 hover:text-white",
     },
     "/cart": {
-      active: "bg-orange-600/25 text-orange-300 border-orange-500/50 font-semibold",
+      active:
+        "bg-orange-600/25 text-orange-300 border-orange-500/50 font-semibold",
       inactive:
         "bg-orange-500/10 text-orange-200 border-orange-500/20 hover:bg-orange-500/20 hover:text-white",
     },
@@ -67,17 +74,20 @@ const DRAWER_LINK_THEMES: Record<string, { active: string; inactive: string }> =
         "bg-blue-500/10 text-blue-200 border-blue-500/20 hover:bg-blue-500/20 hover:text-white",
     },
     "/stock": {
-      active: "bg-amber-600/25 text-amber-300 border-amber-500/50 font-semibold",
+      active:
+        "bg-amber-600/25 text-amber-300 border-amber-500/50 font-semibold",
       inactive:
         "bg-amber-500/10 text-amber-200 border-amber-500/20 hover:bg-amber-500/20 hover:text-white",
     },
     "/history": {
-      active: "bg-purple-600/25 text-purple-300 border-purple-500/50 font-semibold",
+      active:
+        "bg-purple-600/25 text-purple-300 border-purple-500/50 font-semibold",
       inactive:
         "bg-purple-500/10 text-purple-200 border-purple-500/20 hover:bg-purple-500/20 hover:text-white",
     },
     "/system": {
-      active: "bg-indigo-600/25 text-indigo-300 border-indigo-500/50 font-semibold",
+      active:
+        "bg-indigo-600/25 text-indigo-300 border-indigo-500/50 font-semibold",
       inactive:
         "bg-indigo-500/10 text-indigo-200 border-indigo-500/20 hover:bg-indigo-500/20 hover:text-white",
     },
@@ -125,12 +135,13 @@ export default function Navbar() {
   const getDesktopLinkClass = (href: string) => {
     const isActive = pathname === href;
     const theme = DESKTOP_LINK_THEMES[href] || {
-      active: "bg-emerald-600 text-white border-emerald-500 font-semibold shadow-xs",
+      active:
+        "bg-emerald-600/25 text-emerald-300 border-emerald-500/50 font-semibold shadow-xs",
       inactive:
-        "bg-slate-800 text-slate-200 border-slate-700 hover:bg-slate-700 hover:text-white font-medium",
+        "bg-slate-800/60 text-slate-200 border-slate-700/60 hover:bg-slate-800 hover:text-white font-semibold",
     };
 
-    return `flex items-center space-x-1.5 text-xs px-3 py-2 rounded-lg border transition whitespace-nowrap ${
+    return `flex items-center space-x-1.5 text-xs px-3 py-2 rounded-lg border transition-colors whitespace-nowrap ${
       isActive ? theme.active : theme.inactive
     }`;
   };
@@ -138,12 +149,13 @@ export default function Navbar() {
   const getDrawerLinkClass = (href: string) => {
     const isActive = pathname === href;
     const theme = DRAWER_LINK_THEMES[href] || {
-      active: "bg-emerald-600/20 text-emerald-300 border-emerald-500/40 font-semibold",
+      active:
+        "bg-emerald-600/20 text-emerald-300 border-emerald-500/40 font-semibold",
       inactive:
         "bg-slate-800/50 text-slate-200 border-slate-700/50 hover:bg-slate-800/80 hover:text-white",
     };
 
-    return `flex items-center justify-between px-3.5 py-3 rounded-xl text-sm font-medium border transition-all ${
+    return `flex items-center justify-between px-3.5 py-3 rounded-xl text-sm font-medium border transition-colors ${
       isActive ? theme.active : theme.inactive
     }`;
   };
@@ -171,22 +183,22 @@ export default function Navbar() {
               {/* เมนูสำหรับหน้าจอ PC */}
               <div className="hidden lg:flex items-center space-x-1.5">
                 <Link href="/" className={getDesktopLinkClass("/")}>
-                  <Store className="h-4 w-4 shrink-0" />
+                  <Store className="h-4 w-4 shrink-0 text-emerald-400" />
                   <span>หน้าแรก</span>
                 </Link>
 
                 {isAdmin && (
                   <>
                     <Link href="/pos" className={getDesktopLinkClass("/pos")}>
-                      <ScanBarcode className="h-4 w-4 shrink-0" />
-                      <span>ขายหน้าร้าน (POS mode)</span>
+                      <ScanBarcode className="h-4 w-4 shrink-0 text-blue-400" />
+                      <span>จุดขายหน้าร้าน POS</span>
                     </Link>
 
                     <Link
                       href="/stock"
                       className={getDesktopLinkClass("/stock")}
                     >
-                      <TableProperties className="h-4 w-4 shrink-0" />
+                      <TableProperties className="h-4 w-4 shrink-0 text-amber-400" />
                       <span>คลังสินค้า</span>
                     </Link>
 
@@ -194,7 +206,7 @@ export default function Navbar() {
                       href="/history"
                       className={getDesktopLinkClass("/history")}
                     >
-                      <History className="h-4 w-4 shrink-0" />
+                      <History className="h-4 w-4 shrink-0 text-purple-400" />
                       <span>ประวัติและรายงาน</span>
                     </Link>
                   </>
@@ -205,7 +217,7 @@ export default function Navbar() {
                     href="/system"
                     className={getDesktopLinkClass("/system")}
                   >
-                    <Settings className="h-4 w-4 shrink-0" />
+                    <Settings className="h-4 w-4 shrink-0 text-indigo-400" />
                     <span>ตั้งค่าระบบ</span>
                   </Link>
                 )}
@@ -213,14 +225,14 @@ export default function Navbar() {
                 {canShowCart && (
                   <Link
                     href="/cart"
-                    className={`relative p-2 rounded-lg border transition ml-1 ${
+                    className={`relative p-2 rounded-lg border transition-colors ml-1 ${
                       pathname === "/cart"
-                        ? "bg-orange-600 text-white border-orange-500 shadow-xs"
-                        : "bg-orange-50 hover:bg-orange-100 text-orange-700 border-orange-200/80"
+                        ? "bg-orange-600/25 text-orange-300 border-orange-500/50 shadow-xs"
+                        : "bg-orange-500/10 hover:bg-orange-500/20 text-orange-200 hover:text-white border-orange-500/20"
                     }`}
                     aria-label="ตะกร้าสินค้า"
                   >
-                    <ShoppingCart className="h-4 w-4" />
+                    <ShoppingCart className="h-4 w-4 text-orange-400" />
                     {totalCartItems > 0 && (
                       <span className="absolute -top-1.5 -right-1.5 bg-amber-500 text-slate-950 text-[10px] font-extrabold px-1.5 py-0.2 rounded-full">
                         {totalCartItems}
@@ -243,7 +255,7 @@ export default function Navbar() {
                       type="button"
                       onClick={signOut}
                       title="ออกจากระบบ"
-                      className="flex items-center space-x-1 px-2.5 py-2 bg-rose-50 hover:bg-rose-600 text-rose-700 hover:text-white border border-rose-200/90 hover:border-rose-600 rounded-lg text-xs font-medium transition shadow-2xs"
+                      className="flex items-center space-x-1 px-2.5 py-2 bg-rose-950/60 hover:bg-rose-900/80 text-rose-300 hover:text-rose-200 border border-rose-800/60 rounded-lg text-xs font-semibold transition-colors shadow-2xs"
                     >
                       <LogOut className="h-4 w-4" />
                       <span>ออกจากระบบ</span>
@@ -253,7 +265,7 @@ export default function Navbar() {
                   <button
                     type="button"
                     onClick={() => setIsAuthModalOpen(true)}
-                    className="flex items-center space-x-1.5 bg-sky-600 hover:bg-sky-500 text-white px-3 py-2 rounded-lg text-xs font-semibold transition ml-1.5 whitespace-nowrap shadow-xs"
+                    className="flex items-center space-x-1.5 bg-sky-600 hover:bg-sky-500 text-white px-3 py-2 rounded-lg text-xs font-semibold transition-colors ml-1.5 whitespace-nowrap shadow-xs"
                   >
                     <LogIn className="h-4 w-4" />
                     <span>เข้าสู่ระบบ</span>
@@ -266,14 +278,14 @@ export default function Navbar() {
                 {canShowCart && (
                   <Link
                     href="/cart"
-                    className={`relative p-2 rounded-lg border transition ${
+                    className={`relative p-2 rounded-lg border transition-colors ${
                       pathname === "/cart"
-                        ? "bg-orange-600 text-white border-orange-500"
-                        : "bg-orange-50 hover:bg-orange-100 text-orange-700 border-orange-200/80"
+                        ? "bg-orange-600/25 text-orange-300 border-orange-500/50"
+                        : "bg-orange-500/10 hover:bg-orange-500/20 text-orange-200 border-orange-500/20"
                     }`}
                     aria-label="ตะกร้าสินค้า"
                   >
-                    <ShoppingCart className="h-5 w-5" />
+                    <ShoppingCart className="h-5 w-5 text-orange-400" />
                     {totalCartItems > 0 && (
                       <span className="absolute top-0.5 right-0.5 bg-amber-500 text-slate-950 text-[10px] font-extrabold px-1.5 py-0.2 rounded-full">
                         {totalCartItems}
@@ -286,7 +298,7 @@ export default function Navbar() {
                   <button
                     type="button"
                     onClick={() => setIsAuthModalOpen(true)}
-                    className="p-2 bg-sky-600 hover:bg-sky-500 text-white rounded-lg transition"
+                    className="p-2 bg-sky-600 hover:bg-sky-500 text-white rounded-lg transition-colors"
                     aria-label="เข้าสู่ระบบ"
                   >
                     <UserCircle2 className="h-5 w-5" />
@@ -443,7 +455,7 @@ export default function Navbar() {
                     >
                       <span className="flex items-center space-x-3">
                         <ScanBarcode className="h-4 w-4 text-blue-400" />
-                        <span>ขายหน้าร้าน (POS mode)</span>
+                        <span>จุดขายหน้าร้าน POS</span>
                       </span>
                       <ChevronRight className="h-4 w-4 opacity-60" />
                     </Link>

@@ -639,7 +639,7 @@ export default function HistoryAuditPage() {
               <div className="flex flex-wrap items-center gap-2 text-xs">
                 <span className="inline-flex items-center space-x-1 font-semibold text-slate-700">
                   <Calendar className="h-4 w-4 text-emerald-600" />
-                  <span>ขอบเขตวันที่:</span>
+                  <span>ขอบเขตวันที่</span>
                 </span>
                 <input
                   type="date"
@@ -681,7 +681,7 @@ export default function HistoryAuditPage() {
                 onChange={(e) => setLogActionFilter(e.target.value)}
                 className="px-3 py-2 bg-slate-50 border border-slate-300 rounded-lg text-xs font-semibold text-slate-700"
               >
-                <option value="all">ประเภท: ทั้งหมด</option>
+                <option value="all">ทั้งหมด</option>
                 <option value="sale">ขายออก (SALE)</option>
                 <option value="restock">รับเข้า (RESTOCK)</option>
                 <option value="adjust">ปรับยอด (ADJUST)</option>
@@ -694,7 +694,7 @@ export default function HistoryAuditPage() {
             <table className="w-full text-left border-collapse min-w-[600px]">
               <thead>
                 <tr className="bg-slate-900 text-slate-200 text-xs uppercase">
-                  <th className="p-3">วัน-เวลา</th>
+                  <th className="p-3">วันที่ - เวลา</th>
                   <th className="p-3">สินค้า</th>
                   <th className="p-3">ประเภท</th>
                   <th className="p-3 text-right">เปลี่ยนแปลง</th>

@@ -444,7 +444,7 @@ export default function HomePage() {
                           </span>
                         ) : (
                           <span className="text-xs text-slate-500 bg-slate-100 px-2 py-0.5 rounded">
-                            สอบถามราคา
+                            สอบถามราคาหน้าร้าน
                           </span>
                         )}
                       </td>

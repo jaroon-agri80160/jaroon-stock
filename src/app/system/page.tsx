@@ -230,7 +230,7 @@ export default function SystemSettingsPage() {
           <div className="flex items-center space-x-2.5">
             <Database className="h-5 w-5 text-emerald-600" />
             <h2 className="font-bold text-base text-slate-900">
-              สถานะการเชื่อมต่อฐานข้อมูล (Supabase Database)
+              สถานะการเชื่อมต่อ
             </h2>
           </div>
           <button
@@ -242,47 +242,47 @@ export default function SystemSettingsPage() {
             <RefreshCw
               className={`h-3.5 w-3.5 ${isPinging ? "animate-spin" : ""}`}
             />
-            <span>ทดสอบการเชื่อมต่อ</span>
+            <span>ตรวจสอบสถานะการเชื่อมต่อ</span>
           </button>
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
           <div className="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
-            <span className="text-slate-500 block mb-1">Environment Config</span>
+            <span className="text-slate-500 block mb-1">การตั้งค่าระบบ</span>
             <span className="font-bold text-slate-900 flex items-center space-x-1.5">
               {isEnvLoaded ? (
                 <>
                   <CheckCircle2 className="h-4 w-4 text-emerald-600" />
-                  <span>โหลดค่า URL & Key ครบ</span>
+                  <span>พร้อมใช้งาน</span>
                 </>
               ) : (
                 <>
                   <XCircle className="h-4 w-4 text-rose-600" />
-                  <span>ไม่พบค่าเชื่อมต่อ .env</span>
+                  <span>ไม่พร้อมใช้งาน</span>
                 </>
               )}
             </span>
           </div>
 
           <div className="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
-            <span className="text-slate-500 block mb-1">สถานะฐานข้อมูล</span>
+            <span className="text-slate-500 block mb-1">คลังเก็บข้อมูล</span>
             <span className="font-bold text-slate-900 flex items-center space-x-1.5">
               {isDbConnected ? (
                 <>
                   <CheckCircle2 className="h-4 w-4 text-emerald-600" />
-                  <span className="text-emerald-700">เชื่อมต่อปกติ (Online)</span>
+                  <span className="text-emerald-700">เชื่อมต่อ</span>
                 </>
               ) : (
                 <>
                   <XCircle className="h-4 w-4 text-rose-600" />
-                  <span className="text-rose-700">ขาดการเชื่อมต่อ</span>
+                  <span className="text-rose-700">ไม่มีการเชื่อมต่อ</span>
                 </>
               )}
             </span>
           </div>
 
           <div className="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
-            <span className="text-slate-500 block mb-1">ความเร็วตอบสนอง (Ping)</span>
+            <span className="text-slate-500 block mb-1">ความเร็วการเชื่อมต่อ</span>
             <span className="font-bold text-slate-900">
               {pingMs !== null ? `${pingMs} ms` : "-"}
             </span>
@@ -291,7 +291,7 @@ export default function SystemSettingsPage() {
 
         {dbError && (
           <p className="text-xs text-rose-700 bg-rose-50 border border-rose-200 p-3 rounded-xl">
-            รายละเอียดข้อผิดพลาด: {dbError}
+            ข้อผิดพลาด {dbError}
           </p>
         )}
       </div>
@@ -311,10 +311,10 @@ export default function SystemSettingsPage() {
                 </div>
                 <div>
                   <h3 className="font-semibold text-sm text-slate-900">
-                    เปิด-ปิดระบบสั่งซื้อออนไลน์
+                    ระบบสั่งซื้อออนไลน์
                   </h3>
                   <p className="text-xs text-slate-500">
-                    อนุญาตให้ลูกค้าสมาชิก (User) หยิบสินค้าใส่ตะกร้าและส่งคำสั่งซื้อออนไลน์
+                    อนุญาตให้ลูกค้าสมาชิกหยิบสินค้าใส่ตะกร้าและส่งคำสั่งซื้อออนไลน์
                   </p>
                 </div>
               </div>
@@ -348,10 +348,10 @@ export default function SystemSettingsPage() {
                 </div>
                 <div>
                   <h3 className="font-semibold text-sm text-slate-900">
-                    เปิด-ปิดการแสดงราคาสินค้าหน้าร้าน
+                    ระบบแสดงราคาสินค้า
                   </h3>
                   <p className="text-xs text-slate-500">
-                    หากปิดไว้ บุคคลทั่วไปและสมาชิกจะเห็นข้อความ &quot;สอบถามราคาหน้าร้าน&quot; แทนตัวเลขราคา
+                    บุคคลทั่วไปและสมาชิกจะเห็นข้อความ &quot;สอบถามราคาหน้าร้าน&quot; แทนตัวเลขราคา
                   </p>
                 </div>
               </div>

@@ -819,7 +819,7 @@ export default function QrStickerModal({
 
               <div className="flex items-center justify-between pt-1">
                 <span className="text-[11px] text-slate-500">
-                  ย่อ/ขยายตัวอย่าง:
+                  ย่อ/ขยายตัวอย่าง
                 </span>
                 <div className="inline-flex items-center space-x-1">
                   <button

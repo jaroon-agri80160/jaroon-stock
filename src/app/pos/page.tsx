@@ -512,7 +512,7 @@ export default function PosCashierPage() {
           <div className="flex flex-wrap items-center justify-between gap-2">
             <h1 className="font-bold text-base sm:text-lg text-slate-900 flex items-center space-x-2">
               <ScanBarcode className="h-5 w-5 text-emerald-600" />
-              <span>จุดขายหน้าร้าน (Web POS)</span>
+              <span>จุดขายหน้าร้าน POS</span>
             </h1>
 
             <div className="flex items-center space-x-2">
@@ -552,7 +552,7 @@ export default function PosCashierPage() {
 
           <div className="pt-1">
             <p className="text-[11px] font-semibold text-slate-400 mb-2">
-              เลือกสินค้าด่วน (คลิกเพื่อเพิ่มลงบิล):
+              เลือกสินค้าด่วน (คลิกเพื่อเพิ่มลงบิล)
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-1.5 max-h-36 overflow-y-auto pr-1">
               {products.slice(0, 12).map((p) => (
@@ -667,7 +667,7 @@ export default function PosCashierPage() {
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs">
             <div className="space-y-1.5">
               <label className="font-semibold text-slate-600 block">
-                ลูกค้า:
+                ลูกค้า
               </label>
               <select
                 value={selectedCustomer}
@@ -704,7 +704,7 @@ export default function PosCashierPage() {
 
             <div className="space-y-1.5">
               <label className="font-semibold text-slate-600 block">
-                ผู้สั่ง / การรับของ:
+                ผู้สั่ง / การรับของ
               </label>
               <select
                 value={selectedOrderer}
@@ -732,7 +732,7 @@ export default function PosCashierPage() {
 
             <div>
               <label className="font-semibold text-slate-600 block mb-1">
-                ค่าส่ง (บาท):
+                ค่าส่ง (บาท)
               </label>
               <input
                 type="number"
@@ -747,7 +747,7 @@ export default function PosCashierPage() {
 
             <div>
               <label className="font-semibold text-slate-600 block mb-1">
-                ส่วนลดท้ายบิล (บาท):
+                ส่วนลดท้ายบิล (บาท)
               </label>
               <input
                 type="number"
@@ -791,7 +791,7 @@ export default function PosCashierPage() {
           {paymentMethod === "cash" && (
             <div className="space-y-2">
               <label className="text-xs font-semibold text-slate-700 block">
-                รับเงินสดมา (บาท):
+                รับเงินสดมา (บาท)
               </label>
               <input
                 type="number"
